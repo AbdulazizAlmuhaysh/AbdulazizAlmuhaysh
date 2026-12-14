@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+  <title id="title">Abdulaziz Almuhaysh — Mechanical engineering, computer vision and simulation</title>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#365169" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#142738"/>
+    <rect x="855" width="345" height="300" fill="#1d3549"/>
+    <rect x="855" width="345" height="300" fill="url(#grid)"/>
+    <rect x="58" y="52" width="56" height="5" rx="2.5" fill="#ffba78"/>
+    <text x="58" y="133" fill="#f7f5ee" font-family="Arial, sans-serif" font-size="60" font-weight="700">Abdulaziz Almuhaysh</text>
+    <text x="60" y="183" fill="#c7d9e5" font-family="Arial, sans-serif" font-size="26">Mechanical engineering student</text>
+    <text x="60" y="242" fill="#69e0c8" font-family="Arial, sans-serif" font-size="24" font-weight="700">Computer vision</text>
+    <circle cx="269" cy="234" r="4" fill="#ffba78"/>
+    <text x="289" y="242" fill="#69e0c8" font-family="Arial, sans-serif" font-size="24" font-weight="700">Engineering simulation</text>
+    <g fill="none" stroke="#69e0c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M928 99V60h39m111 0h39v39m0 102v39h-39m-111 0h-39v-39"/>
+      <circle cx="1023" cy="150" r="62"/>
+      <circle cx="1023" cy="150" r="24"/>
+      <path d="M1023 88v27m62 35h-27m-35 62v-27m-62-35h27"/>
+    </g>
+    <circle cx="1067" cy="106" r="8" fill="#ffba78"/>
+  </g>
+</svg>
